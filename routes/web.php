@@ -3,5 +3,6 @@
 use Illuminate\Support\Facades\Route;
 
 Route::get('/', function () {
-    return view('welcome');
+echo "halo nama saya ilham";
+    //return view('welcome');
 });
