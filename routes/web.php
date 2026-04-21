@@ -9,6 +9,5 @@ echo "halo nama saya ilham";
 
 Route::get('/path1/path2/detail', function () {
 echo "jalan gagak 16";
-echo <br>;
     //return view('welcome');
 });
