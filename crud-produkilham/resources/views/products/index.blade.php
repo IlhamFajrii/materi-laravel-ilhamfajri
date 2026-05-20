@@ -11,7 +11,7 @@
 
 <div class="container mt-4">
 
-    <h2 class="mb-4">CRUD Produk</h2>
+    <h2 class="mb-4">CRUD Produk Toko Aliong</h2>
 
     <a href="/products/create" class="btn btn-primary mb-3">
         Tambah Produk
